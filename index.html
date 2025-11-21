@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VRM フェイストラッキング</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="controls">
+            <h1>VRM フェイストラッキング</h1>
+            <input type="file" id="vrmInput" accept=".vrm">
+            <button id="startCamera">カメラ起動</button>
+            <div id="status">VRMファイルを選択してください</div>
+        </div>
+
+        <div id="canvasContainer">
+            <canvas id="output"></canvas>
+            <video id="video" autoplay playsinline></video>
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
